@@ -1,0 +1,48 @@
+@import url("reset.css");
+@import url("root.css");
+@import url("presets.css");
+@import url("medias.css");
+
+.load-section {
+    opacity: 0;
+    transition: opactiy 0.5s ease-in-out;
+    background-color: var(--background-load);
+    width: 100%;
+    pointer-events: none;
+    height: 100vh;
+    z-index: var(--index-load);
+}
+
+.load-section-active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.load-section-remove {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.load-gif {
+    width: 100%;
+    filter: saturate(0);
+    transition: filter 0.3s ease-in-out;
+    max-width: 300px;
+    animation: load-animation 1s ease-in-out forwards;
+}
+
+.load-gif:active {
+    filter: saturate(100%);
+}
+
+@keyframes load-animation {
+    0% {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}

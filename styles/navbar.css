@@ -1,0 +1,134 @@
+@import url("reset.css");
+@import url("root.css");
+@import url("presets.css");
+@import url("medias.css");
+
+.navbar {
+    display: flex;
+    width: 100%;
+    height: min-content;
+    background-color: var(--background-navbar-bg);
+    z-index: var(--index-navbar);
+
+
+}
+
+.logo {
+    font-size: 16px;
+    font-family: cursive;
+}
+
+.navbar-content {
+    padding: 25px;
+    margin-bottom: auto;
+
+    display: none;
+    margin-top: 20px;
+    background-color: var(--background-navbar-bg);
+    width: 100%;
+    height: 100vh;
+    gap: 25px;
+}
+
+.navbar-content-active {
+    display: flex;
+}
+
+.navbar-title {
+    display: flex;
+    padding: 0 10px;
+    justify-content: space-between;
+    height: 15vh;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1px solid var(--border-navbar-bg);
+    background-color: var(--background-navbar-bg);
+
+}
+
+.icon-menu {
+    width: 100%;
+    max-width: 24px;
+}
+
+.ul-navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.li-menu-text {
+    transition: 0.2s ease-in-out;
+    list-style: none;
+    color: var(--color-texts-bg);
+    width: fit-content;
+}
+
+
+
+.li-menu-text-active {
+    color: white;
+    transform: translateX(-5px) scale(1.03);
+}
+
+
+
+.icon-navbar {
+
+    opacity: 0.7;
+    transition: 0.2s ease-in-out;
+    width: 25px;
+    border-radius: 520%;
+}
+
+.icon-navbar-active {
+    opacity: 1;
+    transform: scale(0.8);
+}
+
+
+
+.home {
+    color: white;
+}
+
+.icon-ul {
+    display: flex;
+    width: 100;
+    max-width: 23px;
+    gap: 15px;
+    opacity: 0.6;
+}
+
+.item-ul {
+    display: flex;
+    width: 100%;
+    max-width: 100px;
+    gap: 10px;
+}
+
+.icons-navbar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+}
+
+.li-navbar-text-active {
+    color: white;
+    transform: translateX(-5px) scale(1.03);
+}
+
+.item-ul-active {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.icon-menu-on {
+    transform: rotateX(40deg);
+}
+.text-navbar {
+    display: none;
+}
+.icon-home {
+    opacity: 1;
+}

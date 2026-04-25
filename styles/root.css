@@ -1,0 +1,23 @@
+:root {
+    --primary-bg: #0b0c14;
+    --secondary-bg: #222222;
+    --third-bg: #161616;
+    --background-load:#030303;
+    --color-texts-bg: #b6b6b6;
+    --background-bg: #ffffff10;
+    --background-body: linear-gradient(to bottom,  #191a21,#31343e, #141215);
+    --scroll-background: #2B2D36;
+    --overlay-background: linear-gradient(to bottom, transparent, #0000008d);
+    --btn-two-background: #2121217e;
+    --background-section-bg: #0b0b0b;
+    --background-card-search-one: #14104089;
+    --scroll-bg: rgba(179, 179, 179, 0.426);
+    --background-photo-bg: #1d1d21b8;
+    --scroll-background-bg: #121215;
+    --background-navbar-bg: #101116;
+    --scroll-active-bg: #ebebebaa;
+    --border-navbar-bg: #8080805b;
+    --index-navbar: 30;
+    --index-search: 40;
+    --index-load: 50;
+}
